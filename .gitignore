@@ -1,0 +1,11 @@
+# Personal financial data: never commit
+data/
+*.db
+*.xlsx
+*.xls
+
+# Python / environment
+__pycache__/
+*.pyc
+.venv/
+venv/
